@@ -87,6 +87,10 @@ Resulting Publication:
 - Role: Team Member
 - Focus: Deep Learning Training Acceleration
 - Technologies: Audio-MAE, Swin Transformer, Vision Transformer, Transformer Engine, NVIDIA A100
+- **Key Results & Impact:**
+  - Achieved **3.6× overall training speedup** (combining **1.3× software optimization** with hardware acceleration) on **2× NVIDIA A100 GPUs**.
+  - Reduced GPU memory footprint and data transfer latency by migrating from FP32 to **FP8/FP16 mixed precision** via Transformer Engine.
+  - Profiled and resolved GPU utilization bottlenecks using **NVIDIA Nsight Systems** and Tensor Core acceleration.
 
 Featured by NCHC:
 https://www.nchc.org.tw/Message/MessageView/3941?mid=165&page=1
