@@ -22,7 +22,7 @@ Recently graduated with an M.S. degree from NTUT. Currently organizing research 
   - 國立臺北科技大學 自動化科技研究所 碩士 (2024-2026)｜[Lab Website](https://regal-jelly-ffe70e.netlify.app/) ｜ [M.S. Research](https://github.com/你的碩士研究Repo)
 
 - B.S. in Applied Artificial Intelligence, Ming Chuan University (2020-2024)
-  - 銘傳大學 人工智慧應用學系 學士 (2020-2024)｜[Dept. Website](https://aai.mcu.edu.tw/) ｜ [B.S. Capstone Project](https://github.com/你的大學專題Repo)
+  - 銘傳大學 人工智慧應用學系 學士 (2020-2024)｜[Dept. Website](https://aai.mcu.edu.tw/) ｜ [B.S. Capstone Project](https://github.com/yiyangsyu/2024-bs-capstone-self-supervised-learning-local-dimming)
 
 ---
 
