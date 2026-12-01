@@ -171,4 +171,3 @@ This Github account contains my academic, research, and professional portfolio, 
 
 - Email: yiyangsyu@gmail.com
 - GitHub: https://github.com/yiyangsyu
-- HuggingFace: https://huggingface.co/yiyangsyu
