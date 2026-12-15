@@ -110,8 +110,9 @@ https://www.nchc.org.tw/Message/MessageView/3941?mid=165&page=1
   - Designed and deployed a privacy-first, locally executed AI Agent system optimized for standard business laptops without dedicated high-end GPUs.
   -  專為一般商務筆電（無需高階獨立顯卡）設計並部署的本地端 AI Agent 系統，兼顧資料隱私與離線運算效率。
 - **Key Features & Architecture | 核心架構與特色：**
-  - 
-  - 
+  - Local LLM Inference: Utilized quantized lightweight models via Ollama to achieve low-latency reasoning under constrained CPU/RAM resources.（透過 Ollama 部署量化輕量級模型，在有限的 CPU 與記憶體資源下實現低延遲推理。）
+  - Multi-Agent Routing & Workflow Automation: Built an intent-routing orchestrator that dispatches user requests to specialized sub-agents, supporting both on-demand task execution and scheduled automated workflows.（建置具備意圖分流機制的主控 Agent，能依據使用者指令將任務派發至專屬子 Agent 處理，並支援排程自動化作業。）
+  - Data Privacy & Human-in-the-Loop (HITL) Governance: Ensured 100% on-device processing to eliminate cloud API costs and data leakage risks, while integrating human-in-the-loop approval gates to keep critical execution decisions under user control.（確保 100% 裝置端本地處理以消除雲端 API 成本與機密外洩風險，並導入人工審查（HITL）確認機制，確保關鍵操作的最終執行權掌握在使用者手中。）
 - **Tech Stack | 技術棧：**
   - 開發語言與擴充： Python、Open WebUI (Native Tools / Pipelines)
   - 推論引擎與模型： Ollama、Qwen (LLM)、BGE-M3 (Embedding)
