@@ -14,6 +14,7 @@ I recently earned my Master's degree from National Taipei University of Technolo
 Additionally, I completed the full OpenAI Academy certification series, including Apply AI at Work and Build with AI, gaining practical insights into building, deploying, and managing both personal and enterprise-level AI agents.
 
 近期已取得國立臺北科技大學碩士學位。目前正在服兵役，預計於 2027 年 4 月退伍；服役期間仍利用假日持續精進演算法能力，不定時更新 LeetCode 解題進度，並預計在退伍後陸續公開碩士研究成果與相關專案實作。
+
 此外，也完成了 OpenAI Academy 的《Apply AI at Work》與《Build with AI》全系列課程認證，具備個人與企業級 AI Agent 的建置、應用及管理實務認知。
 
 ---
