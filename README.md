@@ -23,10 +23,10 @@ Additionally, I completed the full OpenAI Academy certification series, includin
 ## 🎓 Education | 學歷
 
 - M.S. in Automation Technology, National Taipei University of Technology (2024-2026)
-  - 國立臺北科技大學 自動化科技研究所 碩士 (2024-2026)｜[Lab Website](https://regal-jelly-ffe70e.netlify.app/) ｜ [M.S. Research](https://github.com/yiyangsyu/2026-ms-thesis)
+  - 國立臺北科技大學 自動化科技研究所 碩士 (2024-2026)｜[Lab Website](https://regal-jelly-ffe70e.netlify.app/) ｜ [M.S. Research / Coming Soon after Military Service](https://github.com/yiyangsyu/2026-ms-thesis)
 
 - B.S. in Applied Artificial Intelligence, Ming Chuan University (2020-2024)
-  - 銘傳大學 人工智慧應用學系 學士 (2020-2024)｜[Dept. Website](https://aai.mcu.edu.tw/) ｜ [B.S. Capstone Project](https://github.com/yiyangsyu/2024-bs-capstone)
+  - 銘傳大學 人工智慧應用學系 學士 (2020-2024)｜[Dept. Website](https://aai.mcu.edu.tw/) ｜ [B.S. Capstone Project / Coming Soon after Military Service](https://github.com/yiyangsyu/2024-bs-capstone)
 
 ---
 
