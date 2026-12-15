@@ -102,7 +102,7 @@ https://www.nchc.org.tw/Message/MessageView/3941?mid=165&page=1
 ## 📜 Professional Certifications | 專業證照與證明
 
 - OpenAI Academy – Build with AI Learning Path (All Courses Completed), OpenAI (2026)
-  - OpenAI Academy – Build with AI 學習路徑（全系列完課證明），OpenAI (2026)｜[Link](https://github.com/yiyangsyu/certificates/tree/main)
+  - OpenAI Academy – Build with AI 學習路徑（全系列完課證明），OpenAI (2026)｜[Link](https://github.com/yiyangsyu/certificates/tree/main)[Notes](https://github.com/yiyangsyu/course-notes/tree/main/Apply_AI_at_Work)
 
 - OpenAI Academy – Apply AI at Work Learning Path (All Courses Completed), OpenAI (2026)
   - OpenAI Academy – Apply AI at Work 學習路徑（全系列完課證明），OpenAI (2026)｜[Link](https://github.com/yiyangsyu/certificates/tree/main)
