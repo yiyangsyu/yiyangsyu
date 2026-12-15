@@ -107,8 +107,7 @@ https://www.nchc.org.tw/Message/MessageView/3941?mid=165&page=1
 
 ### Local AI Agent System for Business Laptops（商務筆電本地端運算 AI Agent 系統）
 - **Overview | 專案簡介：**
-  - Designed and deployed a privacy-first, locally executed AI Agent system optimized for standard business laptops without dedicated high-end GPUs.
-  -  專為一般商務筆電（無需高階獨立顯卡）設計並部署的本地端 AI Agent 系統，兼顧資料隱私與離線運算效率。
+  - Designed and deployed a privacy-first, locally executed AI Agent system optimized for standard business laptops without dedicated high-end GPUs.（專為一般商務筆電（無需高階獨立顯卡）設計並部署的本地端 AI Agent 系統，兼顧資料隱私與離線運算效率。）
 - **Key Features & Architecture | 核心架構與特色：**
   - Local LLM Inference: Utilized quantized lightweight models via Ollama to achieve low-latency reasoning under constrained CPU/RAM resources.（透過 Ollama 部署量化輕量級模型，在有限的 CPU 與記憶體資源下實現低延遲推理。）
   - Multi-Agent Routing & Workflow Automation: Built an intent-routing orchestrator that dispatches user requests to specialized sub-agents, supporting both on-demand task execution and scheduled automated workflows.（建置具備意圖分流機制的主控 Agent，能依據使用者指令將任務派發至專屬子 Agent 處理，並支援排程自動化作業。）
