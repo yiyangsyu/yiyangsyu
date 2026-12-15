@@ -103,6 +103,23 @@ https://www.nchc.org.tw/Message/MessageView/3941?mid=165&page=1
 
 ---
 
+## 🚀 Featured Projects | 精選專案
+
+### Local AI Agent System for Business Laptops（商務筆電本地端運算 AI Agent 系統）
+- **Overview | 專案簡介：**
+  - Designed and deployed a privacy-first, locally executed AI Agent system optimized for standard business laptops without dedicated high-end GPUs.
+  -  專為一般商務筆電（無需高階獨立顯卡）設計並部署的本地端 AI Agent 系統，兼顧資料隱私與離線運算效率。
+- **Key Features & Architecture | 核心架構與特色：**
+  - 
+  - 
+- **Tech Stack | 技術棧：**
+  - 開發語言與擴充： Python、Open WebUI (Native Tools / Pipelines)
+  - 推論引擎與模型： Ollama、Qwen (LLM)、BGE-M3 (Embedding)
+  - 向量資料庫： ChromaDB
+- **Repository:** [Link / Coming Soon after Military Service](https://github.com/yiyangsyu/lightweight-laptop-ai-agent)
+
+---
+
 ## 📜 Professional Certifications | 專業證照與證明
 
 - OpenAI Academy – Build with AI Learning Path (All Courses Completed), OpenAI (2026)
